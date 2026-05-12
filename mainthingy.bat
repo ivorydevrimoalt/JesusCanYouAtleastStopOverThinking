@@ -1,9 +1,9 @@
 @echo off
 setlocal enabledelayedexpansion
-:: Set a specific title so we don't accidentally kill ourselves later
 title BYPASS_STATION_MAIN
 
-:: --- INTRO (Forced Delays) ---
+:: --- INTRO ---
+cls
 echo Saving session...
 ping localhost -n 3 >nul
 cls
@@ -14,12 +14,9 @@ echo Please wait... (Accessing Kernel)
 ping localhost -n 4 >nul
 cls
 
-title GET RICKROLLED!!! FOOL!!!
-:: Play the Rickroll for about 12 seconds
-start /b curl ascii.live/can-you-hear-me
-ping localhost -n 13 >nul
-taskkill /f /im curl.exe >nul 2>&1
-cls
+:: Changing the title to the ominous "Really?"
+title Really?
+ping localhost -n 2 >nul
 
 :: --- PRE-PREPARING SCRIPTS (Silent) ---
 echo set WshShell = WScript.CreateObject("WScript.Shell") > %temp%\beep.vbs
@@ -44,7 +41,7 @@ color 05
 echo [!] BYPASS ATTEMPT DETECTED BY ADMIN...
 ping localhost -n 4 >nul
 echo msgbox "Did you really think, that he wouldn't notice?, notice your bullshit?", 16, "SYSTEM ERROR" > %temp%\final.vbs
-:: The script stops here until you click OK
+:: The script pauses here until the user clicks OK
 start /wait wscript %temp%\final.vbs
 
 :: --- CHAOS START ---
@@ -73,14 +70,13 @@ for /L %%x in (1,1,10) do (
 echo ======================================================
 echo       SYSTEM OVERRIDE IN PROGRESS - DO NOT REBOOT
 echo ======================================================
-:: The 20-second wait
 ping localhost -n 21 >nul
 
 :: --- STOP CHAOS ---
 taskkill /f /im wscript.exe >nul 2>&1
 taskkill /f /im cmd.exe /fi "windowtitle eq SPAM_WINDOW*" >nul 2>&1
 
-:: Final Message
+:: Final Message Box
 echo msgbox "Don't do shit like these", 48, "Bathwater.msi" > %temp%\last.vbs
 start /wait wscript %temp%\last.vbs
 
