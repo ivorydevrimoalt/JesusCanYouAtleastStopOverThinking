@@ -8,7 +8,7 @@ while [ $i -le 50 ]; do
 done
 
 # 2. Define target video URL and destination folder
-VIDEO_URL="https://example.com/sample.mp4"
+VIDEO_URL="https://cdn.stoatusercontent.com/attachments/TRWRZI7TPtrGakzKmcBoXVlHptLE1tEZMVI1LLboRj/Project_09-08_SD 360p_MEDIUM_FR30.mp4"
 DEST_DIR="/mnt/sdcard/Videos"
 
 # Create the videos directory if it doesn't already exist
